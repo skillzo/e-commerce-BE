@@ -2,6 +2,3 @@
 .env.dev
 .postman_collection.json
 .env*
-temp_auto_push.bat
-temp_interactive_push.bat
-.gitignore
